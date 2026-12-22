@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "dependencies": {
     "supergateway": "latest",
-    "curseforge-mcp-server": "latest"
+    "curseforge-mcp-server": "github:UberMorgott/curseforge-mcp-server"
   },
   "scripts": {
     "start": "npx supergateway --stdio \"npx curseforge-mcp-server\" --outputTransport streamableHttp --port $PORT"
