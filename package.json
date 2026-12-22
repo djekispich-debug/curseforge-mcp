@@ -5,5 +5,5 @@
               "start": "npx -y supergateway --stdio \"npx -y curseforge-mcp-server\" --port $PORT"
                 }
                 }
-                
+
 }
