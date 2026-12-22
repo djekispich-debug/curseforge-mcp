@@ -1,8 +1,11 @@
 {
   "name": "curseforge-mcp",
   "version": "1.0.0",
+  "dependencies": {
+    "supergateway": "latest",
+    "curseforge-mcp-server": "latest"
+  },
   "scripts": {
-    "start": "npx -y supergateway --stdio \"npx -y curseforge-mcp-server\" --outputTransport streamableHttp --port $PORT"
+    "start": "npx supergateway --stdio \"npx curseforge-mcp-server\" --outputTransport streamableHttp --port $PORT"
   }
 }
-
