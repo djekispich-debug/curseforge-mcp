@@ -1,0 +1,9 @@
+{
+      "name": "curseforge-mcp",
+        "version": "1.0.0",
+          "scripts": {
+              "start": "npx -y supergateway --stdio \"npx -y curseforge-mcp-server\" --port $PORT"
+                }
+                }
+                
+}
